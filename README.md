@@ -53,4 +53,4 @@ For example, after pushing the release commit to `main`, run:
 gh release create v1.0.0 'artifacts/1.0.0/*.zip' --repo zezba9000/SimpleAppHub.TestApp --target (git rev-parse HEAD) --title 'SimpleAppHub.TestApp 1.0.0' --notes 'Portable Windows and Linux test packages.'
 ```
 
-Then list the version-pinned release URLs in [SimpleAppHub.Catalogs](https://github.com/zezba9000/SimpleAppHub.Catalogs).
+[SimpleAppHub.Catalogs](https://github.com/zezba9000/SimpleAppHub.Catalogs) points to this repository. Once the GitHub release is published, the hub discovers its platform ZIPs automatically; do not add version-specific URLs to the catalog.
